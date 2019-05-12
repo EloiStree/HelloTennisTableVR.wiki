@@ -1,0 +1,1 @@
+- [200-400 / hour](https://captaincalculator.com/health/calorie/calories-burned-playing-table-tennis-calculator/)
